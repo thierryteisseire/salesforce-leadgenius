@@ -1,0 +1,31 @@
+{
+    "name": "@thierryteisseire/salesforce-leadgenius",
+    "version": "1.0.0",
+    "description": "Salesforce ↔ LeadGenius Skill — Export leads from LeadGenius and import them into Salesforce with custom AI fields, FLS deployment, and automated scripts.",
+    "main": "SKILL.md",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/thierryteisseire/salesforce-leadgenius.git"
+    },
+    "keywords": [
+        "agent-skill",
+        "salesforce",
+        "leadgenius",
+        "ai-agent",
+        "lead-import",
+        "crm",
+        "data-migration"
+    ],
+    "author": "Thierry Teisseire",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/thierryteisseire/salesforce-leadgenius/issues"
+    },
+    "homepage": "https://github.com/thierryteisseire/salesforce-leadgenius#readme",
+    "files": [
+        "SKILL.md",
+        "scripts/",
+        "LICENSE",
+        "README.md"
+    ]
+}

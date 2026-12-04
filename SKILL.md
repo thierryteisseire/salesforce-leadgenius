@@ -3,6 +3,8 @@ name: salesforce-leadgenius
 description: Export LeadGenius leads and import them into Salesforce with custom AI fields, FLS deployment, and automated scripts. Covers Connected App setup, field creation, data mapping, and verification.
 ---
 
+> Deprecated: this skill moved to https://github.com/epsimoai/leadgenius-salesforce. Install it with npx skills add epsimoai/leadgenius-salesforce.
+
 # LeadGenius → Salesforce Import Guide
 
 > How to export leads from LeadGenius and import them into a Salesforce org, with custom fields for all AI insights and enrichment data.
